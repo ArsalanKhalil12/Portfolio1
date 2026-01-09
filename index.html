@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Arsalan Khalil — Portfolio</title>
+  <meta name="description" content="Portfolio of Arsalan Khalil — Web Developer & Computer Science Student" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <!-- NAV -->
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <div class="logo">AK</div>
+        <div class="who">
+          <div class="name">Arsalan Khalil</div>
+          <div class="role">Web Developer • CS Student</div>
+        </div>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div style="display:flex;gap:10px;align-items:center">
+        <button class="menu-btn" id="menuToggle">Menu</button>
+        <a class="cta" href="#contact">Hire me</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="intro fade-up" data-animate>
+        <h1>Hi — I'm <span class="accent">Arsalan Khalil</span></h1>
+        <p>I build clean, responsive websites and small web apps. I'm a computer science student passionate about frontend development, UI/UX, and practical projects that solve local problems.</p>
+
+        <div class="chips">
+          <div class="chip">HTML</div>
+          <div class="chip">CSS</div>
+          <div class="chip">JavaScript</div>
+          <div class="chip">React (Learning)</div>
+          <div class="chip">Git</div>
+        </div>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-outline" href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <aside class="profile-card fade-up" data-animate>
+        <div class="avatar glow" id="avatar"></div>
+        <div class="profile-info">
+          <div class="title">Arsalan Khalil</div>
+          <div class="sub">Front-end Developer • Intern @ Brandora</div>
+        </div>
+
+        <div class="profile-stats">
+          <div class="stat"><div style="font-weight:800">5+</div><div style="font-size:12px;color:var(--muted)">Projects</div></div>
+          <div class="stat"><div style="font-weight:800">Intern</div><div style="font-size:12px;color:var(--muted)">Brandora</div></div>
+        </div>
+
+        <div class="socials">
+          <a href="#" style="color:var(--accent);text-decoration:none;font-weight:800">GitHub</a>
+          <a href="#" style="color:var(--accent-2);text-decoration:none;font-weight:800">LinkedIn</a>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="fade-up" data-animate>
+      <h2>About</h2>
+      <div class="card">
+        <p style="color:var(--muted)">I’m a computer science student focusing on front-end development. I enjoy transforming ideas into responsive user interfaces and building projects that are useful and easy to use. Outside coding, I enjoy Pashto poetry and exploring UI design trends.</p>
+
+        <div style="margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <div class="card">
+            <strong>Education</strong>
+            <div style="color:var(--muted);margin-top:6px">B.Sc. Computer Science — (Kohat University Of Science And Technology)</div>
+          </div>
+          <div class="card">
+            <strong>Interests</strong>
+            <div style="color:var(--muted);margin-top:6px">Web Development, AI for Agriculture, Entrepreneurship</div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:14px">Experience & Timeline</h3>
+        <div class="timeline" style="margin-top:10px">
+          <div class="timeline-item">
+            <div class="dot"></div>
+            <div class="info">
+              <strong>Intern @ Brandora</strong>
+              <div style="color:var(--muted);font-size:13px">October 2025 — Present</div>
+              <div style="margin-top:6px;color:var(--muted);font-size:14px">Working on frontend projects and collaborating on web apps.</div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="dot"></div>
+            <div class="info">
+              <strong>University Projects</strong>
+              <div style="color:var(--muted);font-size:13px">2024 — 2025</div>
+              <div style="margin-top:6px;color:var(--muted);font-size:14px">Software Engineering Project, business project, and AI research presentation.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="fade-up" data-animate>
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project">
+          <img src="https://images.unsplash.com/photo-1523475496153-3d6cc9a8f6d0?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=6b5f6a1f2c" alt="project">
+          <div class="overlay"></div>
+          <div class="ptext">
+            <h3>Software Engineering Project</h3>
+            <p style="color:var(--muted)">Landing page and UI design with responsive menu and order form.</p>
+            <div style="margin-top:8px">
+              <span class="small-tag">HTML</span>
+              <span class="small-tag">CSS</span>
+              <span class="small-tag">Bootstrap</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <a class="btn btn-outline" href="#" title="Live demo">Demo</a>
+            <a class="btn btn-primary" href="#" title="Source code">Code</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=4a9b9f995d" alt="project">
+          <div class="overlay"></div>
+          <div class="ptext">
+            <h3>Agricultural Optimization (AI)</h3>
+            <p style="color:var(--muted)">Research & presentation exploring AI for better crop varieties and water saving.</p>
+            <div style="margin-top:8px">
+              <span class="small-tag">ML</span>
+              <span class="small-tag">Research</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <a class="btn btn-outline" href="#" title="Read report">Report</a>
+            <a class="btn btn-primary" href="#" title="Presentation">Slides</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=7d56c0a4e9" alt="project">
+          <div class="overlay"></div>
+          <div class="ptext">
+            <h3>Hijab & Abaya Business Assignment</h3>
+            <p style="color:var(--muted)">Entrepreneurship project for Kohat market including handwritten notes layout converted to clean PDF.</p>
+            <div style="margin-top:8px">
+              <span class="small-tag">Business</span>
+              <span class="small-tag">Design</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <a class="btn btn-outline" href="#" title="View">View</a>
+            <a class="btn btn-primary" href="#" title="Download">Download</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=7d8e3f6bd2" alt="project">
+          <div class="overlay"></div>
+          <div class="ptext">
+            <h3>Theory of Automata Notes (PDF)</h3>
+            <p style="color:var(--muted)">Comprehensive notes covering automata theory, regular languages, and examples.</p>
+            <div style="margin-top:8px">
+              <span class="small-tag">PDF</span>
+              <span class="small-tag">Notes</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <a class="btn btn-outline" href="#" title="Open">Open</a>
+            <a class="btn btn-primary" href="#" title="Download PDF">Download</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="fade-up" data-animate>
+      <h2>Skills</h2>
+      <div class="card">
+        <div class="skills-grid">
+          <div>
+            <div class="skill-row">
+              <strong>HTML & CSS</strong>
+              <div class="bar"><i data-width="95%"></i></div>
+            </div>
+            <div class="skill-row">
+              <strong>JavaScript</strong>
+              <div class="bar"><i data-width="70%"></i></div>
+            </div>
+            <div class="skill-row">
+              <strong>React</strong>
+              <div class="bar"><i data-width="45%"></i></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="skill-row">
+              <strong>Git & GitHub</strong>
+              <div class="bar"><i data-width="80%"></i></div>
+            </div>
+            <div class="skill-row">
+              <strong>UI / UX</strong>
+              <div class="bar"><i data-width="60%"></i></div>
+            </div>
+            <div class="skill-row">
+              <strong>Research & Writing</strong>
+              <div class="bar"><i data-width="75%"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="fade-up" data-animate>
+      <h2>Testimonials</h2>
+      <div class="testimonials card">
+        <div class="slides" id="slides">
+          <div class="slide">
+            <strong>Supervisor — CodeAlpha</strong>
+            <p style="color:var(--muted)">Arsalan delivered a responsive UI quickly and showed eagerness to learn new tools. Highly recommended for frontend tasks.</p>
+          </div>
+          <div class="slide">
+            <strong>Professor</strong>
+            <p style="color:var(--muted)">Consistent student with excellent notes on Automata. Clear explanations and great formatting.</p>
+          </div>
+          <div class="slide">
+            <strong>Client</strong>
+            <p style="color:var(--muted)">Fast, reliable, and responsive to feedback. The landing page increased local orders for our startup.</p>
+          </div>
+        </div>
+
+        <div class="dots" id="dots"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="fade-up" data-animate>
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div class="card">
+          <h3>Get in touch</h3>
+          <p style="color:var(--muted)">Interested in collaborating or have a question? Send a message — I'll reply as soon as possible.</p>
+          <p style="margin-top:12px"><strong>Email</strong><br><span style="color:var(--muted)">arsalankhattak952@gmail.com</span></p>
+          <p style="margin-top:6px"><strong>Location</strong><br><span style="color:var(--muted)">Kohat, Pakistan</span></p>
+        </div>
+
+        <form class="card" id="contactForm" novalidate>
+          <input type="text" id="name" placeholder="Your name" required>
+          <input type="email" id="email" placeholder="Your email" required>
+          <input type="text" id="subject" placeholder="Subject">
+          <textarea id="message" rows="5" placeholder="Message" required></textarea>
+          <button type="submit">Send Message</button>
+          <div id="formMsg" style="color:var(--muted);font-size:13px;margin-top:6px"></div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Arsalan Khalil — Built with ❤️ • View source on GitHub
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
